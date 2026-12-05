@@ -107,11 +107,19 @@ th{color:var(--muted);font-weight:600;text-transform:uppercase;font-size:.75rem;
 .tk.in .tk-stamp{animation:stamp .4s .6s both}
 @keyframes stamp{0%{transform:rotate(-10deg) scale(2.6);opacity:0}70%{opacity:1}100%{transform:rotate(-10deg) scale(1);opacity:.85}}
 @media(max-width:520px){.tk-body{flex-direction:column;align-items:flex-start;gap:8px}.tk-sep{display:none}.tk-l{text-align:left;min-width:0}}
+.fld{display:block;margin:0 0 12px}
+.fld span{display:block;font-size:.78rem;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.fld input,.fld textarea{width:100%;padding:10px 12px;border-radius:6px;border:1px solid var(--border);background:var(--soft);color:var(--text);font:inherit}
+.fld textarea{min-height:170px;resize:vertical;line-height:1.4;font-size:.9rem}
+.cf2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cmsg{font-size:.88rem;margin-top:10px;color:var(--muted)}
+.links{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+@media(max-width:520px){.cf2{grid-template-columns:1fr}}
 </style></head><body>
 <header>
-  <div class="form">Formateur : <b>Hamid ElAsri</b></div>
+  <div class="form" id="formw">Formateur : <b id="trn">Hamid ElAsri</b></div>
   <h1>TIRAGE AU SORT</h1>
-  <div class="mod">Module : E1400 / E1450</div>
+  <div class="mod" id="modn">Module : E1400 / E1450</div>
   <p id="sub">41 questions</p>
   <div class="poles"></div><div class="ties"></div><div class="rail"></div>
   <div class="train"><svg viewBox="0 0 820 70" role="img" aria-label="Train de marchandises ONCF"><g transform="translate(-154 0)"><rect x="154" y="56" width="126" height="4" fill="#2b3134"/><rect x="164" y="61" width="30" height="2" fill="#3a4448"/><rect x="240" y="61" width="30" height="2" fill="#3a4448"/><rect x="280" y="57" width="7" height="3" fill="#7d8a8d"/><g><circle cx="170" cy="65" r="5" fill="#2b3134"/><circle cx="170" cy="65" r="1.8" fill="#9fb0b3"/><path d="M165.8 65H174.2M170 60.8V69.2" stroke="#9fb0b3" stroke-width=".9"/><animateTransform attributeName="transform" type="rotate" from="0 170 65" to="360 170 65" dur=".5s" repeatCount="indefinite"/></g><g><circle cx="188" cy="65" r="5" fill="#2b3134"/><circle cx="188" cy="65" r="1.8" fill="#9fb0b3"/><path d="M183.8 65H192.2M188 60.8V69.2" stroke="#9fb0b3" stroke-width=".9"/><animateTransform attributeName="transform" type="rotate" from="0 188 65" to="360 188 65" dur=".5s" repeatCount="indefinite"/></g><g><circle cx="246" cy="65" r="5" fill="#2b3134"/><circle cx="246" cy="65" r="1.8" fill="#9fb0b3"/><path d="M241.8 65H250.2M246 60.8V69.2" stroke="#9fb0b3" stroke-width=".9"/><animateTransform attributeName="transform" type="rotate" from="0 246 65" to="360 246 65" dur=".5s" repeatCount="indefinite"/></g><g><circle cx="264" cy="65" r="5" fill="#2b3134"/><circle cx="264" cy="65" r="1.8" fill="#9fb0b3"/><path d="M259.8 65H268.2M264 60.8V69.2" stroke="#9fb0b3" stroke-width=".9"/><animateTransform attributeName="transform" type="rotate" from="0 264 65" to="360 264 65" dur=".5s" repeatCount="indefinite"/></g><rect x="157" y="37" width="57" height="19" rx="1" fill="#f28c1b"/><path d="M161.0 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M166.4 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M171.9 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M177.3 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M182.8 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M188.2 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M193.7 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M199.1 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M204.6 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M210.0 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><rect x="157" y="37" width="57" height="2" fill="rgba(0,0,0,.18)"/><rect x="220" y="37" width="57" height="19" rx="1" fill="#5f7480"/><path d="M224.0 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M229.4 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M234.9 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M240.3 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M245.8 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M251.2 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M256.7 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M262.1 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M267.6 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M273.0 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><rect x="220" y="37" width="57" height="2" fill="rgba(0,0,0,.18)"/><rect x="287" y="56" width="126" height="4" fill="#2b3134"/><rect x="297" y="61" width="30" height="2" fill="#3a4448"/><rect x="373" y="61" width="30" height="2" fill="#3a4448"/><rect x="413" y="57" width="7" height="3" fill="#7d8a8d"/><g><circle cx="303" cy="65" r="5" fill="#2b3134"/><circle cx="303" cy="65" r="1.8" fill="#9fb0b3"/><path d="M298.8 65H307.2M303 60.8V69.2" stroke="#9fb0b3" stroke-width=".9"/><animateTransform attributeName="transform" type="rotate" from="0 303 65" to="360 303 65" dur=".5s" repeatCount="indefinite"/></g><g><circle cx="321" cy="65" r="5" fill="#2b3134"/><circle cx="321" cy="65" r="1.8" fill="#9fb0b3"/><path d="M316.8 65H325.2M321 60.8V69.2" stroke="#9fb0b3" stroke-width=".9"/><animateTransform attributeName="transform" type="rotate" from="0 321 65" to="360 321 65" dur=".5s" repeatCount="indefinite"/></g><g><circle cx="379" cy="65" r="5" fill="#2b3134"/><circle cx="379" cy="65" r="1.8" fill="#9fb0b3"/><path d="M374.8 65H383.2M379 60.8V69.2" stroke="#9fb0b3" stroke-width=".9"/><animateTransform attributeName="transform" type="rotate" from="0 379 65" to="360 379 65" dur=".5s" repeatCount="indefinite"/></g><g><circle cx="397" cy="65" r="5" fill="#2b3134"/><circle cx="397" cy="65" r="1.8" fill="#9fb0b3"/><path d="M392.8 65H401.2M397 60.8V69.2" stroke="#9fb0b3" stroke-width=".9"/><animateTransform attributeName="transform" type="rotate" from="0 397 65" to="360 397 65" dur=".5s" repeatCount="indefinite"/></g><rect x="293" y="36" width="114" height="20" rx="10" fill="#c9ced0"/><rect x="293" y="45" width="114" height="3" fill="#f28c1b"/><path d="M323 37V55M377 37V55" stroke="#8f979a" stroke-width="1.2"/><rect x="343" y="33" width="14" height="4" rx="1.5" fill="#8f979a"/><path d="M307 34H393" stroke="#8f979a" stroke-width="1"/><rect x="420" y="56" width="126" height="4" fill="#2b3134"/><rect x="430" y="61" width="30" height="2" fill="#3a4448"/><rect x="506" y="61" width="30" height="2" fill="#3a4448"/><rect x="546" y="57" width="7" height="3" fill="#7d8a8d"/><g><circle cx="436" cy="65" r="5" fill="#2b3134"/><circle cx="436" cy="65" r="1.8" fill="#9fb0b3"/><path d="M431.8 65H440.2M436 60.8V69.2" stroke="#9fb0b3" stroke-width=".9"/><animateTransform attributeName="transform" type="rotate" from="0 436 65" to="360 436 65" dur=".5s" repeatCount="indefinite"/></g><g><circle cx="454" cy="65" r="5" fill="#2b3134"/><circle cx="454" cy="65" r="1.8" fill="#9fb0b3"/><path d="M449.8 65H458.2M454 60.8V69.2" stroke="#9fb0b3" stroke-width=".9"/><animateTransform attributeName="transform" type="rotate" from="0 454 65" to="360 454 65" dur=".5s" repeatCount="indefinite"/></g><g><circle cx="512" cy="65" r="5" fill="#2b3134"/><circle cx="512" cy="65" r="1.8" fill="#9fb0b3"/><path d="M507.8 65H516.2M512 60.8V69.2" stroke="#9fb0b3" stroke-width=".9"/><animateTransform attributeName="transform" type="rotate" from="0 512 65" to="360 512 65" dur=".5s" repeatCount="indefinite"/></g><g><circle cx="530" cy="65" r="5" fill="#2b3134"/><circle cx="530" cy="65" r="1.8" fill="#9fb0b3"/><path d="M525.8 65H534.2M530 60.8V69.2" stroke="#9fb0b3" stroke-width=".9"/><animateTransform attributeName="transform" type="rotate" from="0 530 65" to="360 530 65" dur=".5s" repeatCount="indefinite"/></g><rect x="424" y="34" width="118" height="22" fill="#7b5b4d"/><rect x="423" y="32" width="120" height="3" fill="#5a4136"/><rect x="464" y="36" width="38" height="18" fill="#6a4c40" stroke="#4e362c" stroke-width="1"/><path d="M483 36V54" stroke="#4e362c" stroke-width="1"/><rect x="424" y="50" width="118" height="2" fill="#f28c1b"/><rect x="553" y="56" width="126" height="4" fill="#2b3134"/><rect x="563" y="61" width="30" height="2" fill="#3a4448"/><rect x="639" y="61" width="30" height="2" fill="#3a4448"/><rect x="679" y="57" width="7" height="3" fill="#7d8a8d"/><g><circle cx="569" cy="65" r="5" fill="#2b3134"/><circle cx="569" cy="65" r="1.8" fill="#9fb0b3"/><path d="M564.8 65H573.2M569 60.8V69.2" stroke="#9fb0b3" stroke-width=".9"/><animateTransform attributeName="transform" type="rotate" from="0 569 65" to="360 569 65" dur=".5s" repeatCount="indefinite"/></g><g><circle cx="587" cy="65" r="5" fill="#2b3134"/><circle cx="587" cy="65" r="1.8" fill="#9fb0b3"/><path d="M582.8 65H591.2M587 60.8V69.2" stroke="#9fb0b3" stroke-width=".9"/><animateTransform attributeName="transform" type="rotate" from="0 587 65" to="360 587 65" dur=".5s" repeatCount="indefinite"/></g><g><circle cx="645" cy="65" r="5" fill="#2b3134"/><circle cx="645" cy="65" r="1.8" fill="#9fb0b3"/><path d="M640.8 65H649.2M645 60.8V69.2" stroke="#9fb0b3" stroke-width=".9"/><animateTransform attributeName="transform" type="rotate" from="0 645 65" to="360 645 65" dur=".5s" repeatCount="indefinite"/></g><g><circle cx="663" cy="65" r="5" fill="#2b3134"/><circle cx="663" cy="65" r="1.8" fill="#9fb0b3"/><path d="M658.8 65H667.2M663 60.8V69.2" stroke="#9fb0b3" stroke-width=".9"/><animateTransform attributeName="transform" type="rotate" from="0 663 65" to="360 663 65" dur=".5s" repeatCount="indefinite"/></g><path d="M559 36H673V49L657 56H575L559 49Z" fill="#6f7c82"/><rect x="559" y="34" width="114" height="3" fill="#56626a"/><rect x="579" y="31" width="14" height="3" fill="#56626a"/><rect x="609" y="31" width="14" height="3" fill="#56626a"/><rect x="639" y="31" width="14" height="3" fill="#56626a"/><path d="M583 37V54M616 37V56M649 37V54" stroke="#56626a" stroke-width="1.4"/><path d="M559 43H673" stroke="#f28c1b" stroke-width="2"/><rect x="686" y="56" width="126" height="4" fill="#2b3134"/><rect x="696" y="61" width="30" height="2" fill="#3a4448"/><rect x="772" y="61" width="30" height="2" fill="#3a4448"/><rect x="812" y="57" width="7" height="3" fill="#7d8a8d"/><g><circle cx="702" cy="65" r="5" fill="#2b3134"/><circle cx="702" cy="65" r="1.8" fill="#9fb0b3"/><path d="M697.8 65H706.2M702 60.8V69.2" stroke="#9fb0b3" stroke-width=".9"/><animateTransform attributeName="transform" type="rotate" from="0 702 65" to="360 702 65" dur=".5s" repeatCount="indefinite"/></g><g><circle cx="720" cy="65" r="5" fill="#2b3134"/><circle cx="720" cy="65" r="1.8" fill="#9fb0b3"/><path d="M715.8 65H724.2M720 60.8V69.2" stroke="#9fb0b3" stroke-width=".9"/><animateTransform attributeName="transform" type="rotate" from="0 720 65" to="360 720 65" dur=".5s" repeatCount="indefinite"/></g><g><circle cx="778" cy="65" r="5" fill="#2b3134"/><circle cx="778" cy="65" r="1.8" fill="#9fb0b3"/><path d="M773.8 65H782.2M778 60.8V69.2" stroke="#9fb0b3" stroke-width=".9"/><animateTransform attributeName="transform" type="rotate" from="0 778 65" to="360 778 65" dur=".5s" repeatCount="indefinite"/></g><g><circle cx="796" cy="65" r="5" fill="#2b3134"/><circle cx="796" cy="65" r="1.8" fill="#9fb0b3"/><path d="M791.8 65H800.2M796 60.8V69.2" stroke="#9fb0b3" stroke-width=".9"/><animateTransform attributeName="transform" type="rotate" from="0 796 65" to="360 796 65" dur=".5s" repeatCount="indefinite"/></g><rect x="689" y="37" width="57" height="19" rx="1" fill="#dcdedf"/><path d="M693.0 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M698.4 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M703.9 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M709.3 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M714.8 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M720.2 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M725.7 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M731.1 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M736.6 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M742.0 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><rect x="689" y="46" width="57" height="3" fill="#f28c1b"/><rect x="689" y="37" width="57" height="2" fill="rgba(0,0,0,.18)"/><rect x="752" y="37" width="57" height="19" rx="1" fill="#34505f"/><path d="M756.0 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M761.4 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M766.9 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M772.3 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M777.8 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M783.2 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M788.7 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M794.1 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M799.6 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><path d="M805.0 39V54" stroke="rgba(0,0,0,.2)" stroke-width="1"/><rect x="752" y="37" width="57" height="2" fill="rgba(0,0,0,.18)"/></g><g transform="translate(662 0)"><path d="M147 44L200 36V54Z" fill="#ffe08a" opacity="0"/>
@@ -147,7 +155,7 @@ th{color:var(--muted);font-weight:600;text-transform:uppercase;font-size:.75rem;
     <button id="snd" class="snd">Son : activé</button>
     <button id="reset" class="ghost">Réinitialiser</button>
   </div>
-  <div class="center" style="margin-top:12px"><a href="#" id="goPres" class="golink">Gérer les absents ↓</a></div>
+  <div class="links"><a href="#" id="goPres" class="golink">Gérer les absents ↓</a><a href="#" id="goCfg" class="golink">Configuration ↓</a></div>
 </div>
 <div class="card"><h2>La liste</h2><div class="list" id="list"></div>
 <p class="note">Points = nombre de sorties. Un nom barré a terminé ses questions.</p></div>
@@ -155,32 +163,59 @@ th{color:var(--muted);font-weight:600;text-transform:uppercase;font-size:.75rem;
 <div class="card" id="presence"><h2>Présence</h2>
 <p class="note" style="margin:0 0 10px">Décoche les absents <b>avant</b> le 1er tirage (verrouillé ensuite). Pour modifier après, utilise « Réinitialiser ».</p>
 <div class="pres" id="pres"></div></div>
+<div class="card" id="config"><h2>Configuration</h2>
+<div class="cf2">
+  <label class="fld"><span>Module</span><input id="cModule" type="text" placeholder="Ex : E1400 / E1450"></label>
+  <label class="fld"><span>Formateur</span><input id="cTrainer" type="text" placeholder="Nom du formateur"></label>
+</div>
+<label class="fld"><span>Collaborateurs (un par ligne)</span><textarea id="cNames" spellcheck="false"></textarea></label>
+<p class="note" style="margin:-6px 0 12px">Astuce : pour corriger la prononciation, écris <b>NOM = prononciation</b> (ex : <b>ZEBBOUJ = Zébbouge</b>).</p>
+<label class="fld"><span>Questions (une par ligne)</span><textarea id="cQs" spellcheck="false" style="min-height:220px"></textarea></label>
+<div class="rule" id="cInfo" style="margin:0 0 12px"></div>
+<div class="btns"><button id="cApply">Appliquer la configuration</button><button id="cDef" class="ghost">Valeurs par défaut</button></div>
+<div class="cmsg" id="cMsg"></div></div>
 </main>
 <script>
-const NAMES=["ENNAIR", "HATIM", "BIRIK", "EL HACHIMI", "ZEBBOUJ", "CHIADNI", "DENNAOUI", "LAKNIFLI", "EL GHAZOUANI", "SABRI", "EL BACHY", "AZZOUZ", "BACHIR", "REDA", "ELKOUZE", "ELMGHARI", "CHAKRANI", "IMANI", "TALIDI", "ATTOBI"];
-const Q=["Citer les différents blocs et armoires de la salle machine E1450 ?", "Décrire la chaine de traction de la locomotive E1400 ?", "Quelles sont les fonctions des consoles principale(TDD) et auxiliaire (ETD) ?", "Quels sont les éléments équipant l’armoire système ?", "Quels sont les éléments équipant l’armoire équipement ?", "Quels sont les éléments équipant l’armoire auxiliaire ?", "Quelles sont les composants d’un bloc moteur ?", "Décrire le circuit d’eau de refroidissement d’une chaine de traction ?", "Quelles sont les fonctions d’une unité de contrôle de traction (TCU) ?", "Quelles sont les fonctions d’une unité de contrôle des auxiliaires (ACU) ?", "Quelles sont les fonctions d’une unité de contrôle de frein (BCU) ?", "Quels sont les blocs qui sont équipés par des voyants de présence tension ?", "Citer les différents éléments qui sont émergés et refroidies par huile diélectrique dans la cuve à selfs ?", "Quel est le rôle de conservateur et dessiccateur de la cuve à selfs ?", "Décrire l’architecture de TCMS de la locomotive ?", "Quel est le rôle de sectionneur de la mise à la terre H(O) ?", "Quels sont les différents CVS équipant la locomotive et donner la tension de sortie, la puissance et les charges de chaque CVS ?", "Quels sont les chaines de traction qui alimentent les CVS 1 et 2 ?", "Vérification à faire par un conducteur en cas de disjonction de la machine avec isolement des deux CVS1 et 2 ?", "Les vérifications à faire en cas de défaut d’insertion Batterie 110V ?", "Citer les différents frein d’immobilisation équipant la locomotive et comment sont –ils agit sur les roues ?", "Donner les numéros des roues qui sont équipées par un frein parking ?", "Citer les différents panneaux et modules équipant l’armoire frein ?", "Citer les différents robinets que peut manœuvrer le CL et leurs emplacements ?", "Quelles sont les différentes positions du manipulateur de frein automatique ?", "Quelles sont les différentes positions du manipulateur de frein direct ?", "Décrire les procédures à faire pour la mise en véhicule ?", "Décrire les procédures à faire pour utiliser la locomotive en double traction ?", "Décrire la Chaine cinématique de la transmission d’effort Moteur de Traction / Châssis de caisse ?", "Comment la locomotive est protégée contre l’incendie ?", "Décrire les procédures pratique pour accéder à la haute tension ?", "Décrire les opérations de préparations d’une locomotive E1450 avant sa sortie du dépôt ?", "Décrire les opérations à faire à la fin de service ?", "Conduite du mécanicien en cas de difficulté de réarmement du DJ ?", "Quelles sont les conditions de fermeture DJ ?", "Quelles sont les conditions de coupure de traction ?", "Quelles sont les conditions d’activation de la vitesse imposée ?", "Les opérations à faire en cas d’absence ou d’insuffisance de l’effort de traction ?", "Quelles sont les mesures à prendre lorsque les 2 consoles ETD et TDD sont hors service ?", "Mesure à prendre en cas de défaut de l’indicateur de vitesse ?", "Les mesures à prendre en cas de perte du ventilateur salle des machines 1ou 2 ?"];
-const PRON={1:"Ennaire",5:"Zébbouge",11:"El Bachi",14:"Rida",16:"El Mrari"};
-const P=NAMES.length,KEY="tirage_e1400_v1",MINP=14;
+const DEF={"module": "E1400 / E1450", "trainer": "Hamid ElAsri", "names": ["ENNAIR = Ennaire", "HATIM", "BIRIK", "EL HACHIMI", "ZEBBOUJ = Zébbouge", "CHIADNI", "DENNAOUI", "LAKNIFLI", "EL GHAZOUANI", "SABRI", "EL BACHY = El Bachi", "AZZOUZ", "BACHIR", "REDA = Rida", "ELKOUZE", "ELMGHARI = El Mrari", "CHAKRANI", "IMANI", "TALIDI", "ATTOBI"], "qs": ["Citer les différents blocs et armoires de la salle machine E1450 ?", "Décrire la chaine de traction de la locomotive E1400 ?", "Quelles sont les fonctions des consoles principale(TDD) et auxiliaire (ETD) ?", "Quels sont les éléments équipant l’armoire système ?", "Quels sont les éléments équipant l’armoire équipement ?", "Quels sont les éléments équipant l’armoire auxiliaire ?", "Quelles sont les composants d’un bloc moteur ?", "Décrire le circuit d’eau de refroidissement d’une chaine de traction ?", "Quelles sont les fonctions d’une unité de contrôle de traction (TCU) ?", "Quelles sont les fonctions d’une unité de contrôle des auxiliaires (ACU) ?", "Quelles sont les fonctions d’une unité de contrôle de frein (BCU) ?", "Quels sont les blocs qui sont équipés par des voyants de présence tension ?", "Citer les différents éléments qui sont émergés et refroidies par huile diélectrique dans la cuve à selfs ?", "Quel est le rôle de conservateur et dessiccateur de la cuve à selfs ?", "Décrire l’architecture de TCMS de la locomotive ?", "Quel est le rôle de sectionneur de la mise à la terre H(O) ?", "Quels sont les différents CVS équipant la locomotive et donner la tension de sortie, la puissance et les charges de chaque CVS ?", "Quels sont les chaines de traction qui alimentent les CVS 1 et 2 ?", "Vérification à faire par un conducteur en cas de disjonction de la machine avec isolement des deux CVS1 et 2 ?", "Les vérifications à faire en cas de défaut d’insertion Batterie 110V ?", "Citer les différents frein d’immobilisation équipant la locomotive et comment sont –ils agit sur les roues ?", "Donner les numéros des roues qui sont équipées par un frein parking ?", "Citer les différents panneaux et modules équipant l’armoire frein ?", "Citer les différents robinets que peut manœuvrer le CL et leurs emplacements ?", "Quelles sont les différentes positions du manipulateur de frein automatique ?", "Quelles sont les différentes positions du manipulateur de frein direct ?", "Décrire les procédures à faire pour la mise en véhicule ?", "Décrire les procédures à faire pour utiliser la locomotive en double traction ?", "Décrire la Chaine cinématique de la transmission d’effort Moteur de Traction / Châssis de caisse ?", "Comment la locomotive est protégée contre l’incendie ?", "Décrire les procédures pratique pour accéder à la haute tension ?", "Décrire les opérations de préparations d’une locomotive E1450 avant sa sortie du dépôt ?", "Décrire les opérations à faire à la fin de service ?", "Conduite du mécanicien en cas de difficulté de réarmement du DJ ?", "Quelles sont les conditions de fermeture DJ ?", "Quelles sont les conditions de coupure de traction ?", "Quelles sont les conditions d’activation de la vitesse imposée ?", "Les opérations à faire en cas d’absence ou d’insuffisance de l’effort de traction ?", "Quelles sont les mesures à prendre lorsque les 2 consoles ETD et TDD sont hors service ?", "Mesure à prendre en cas de défaut de l’indicateur de vitesse ?", "Les mesures à prendre en cas de perte du ventilateur salle des machines 1ou 2 ?"]};
+const CKEY="tirage_cfg_v1",SKEY="tirage_gen_v1";
+let cfg=JSON.parse(JSON.stringify(DEF));
+try{const x=localStorage.getItem(CKEY);if(x){const c=JSON.parse(x);if(c&&c.names&&c.qs&&c.names.length&&c.qs.length)cfg=c}}catch(e){}
+let NAMES=[],SPOK=[],Q=[],P=0;
+function derive(){NAMES=cfg.names.map(x=>x.split("=")[0].trim());SPOK=cfg.names.map(x=>x.indexOf("=")>=0?x.split("=").slice(1).join("=").trim():"");Q=cfg.qs.slice();P=NAMES.length}
+derive();
 let st={log:[],cnt:{},absent:[],plan:null,cur:null};
-try{const x=localStorage.getItem(KEY);if(x)st=Object.assign(st,JSON.parse(x)||{})}catch(e){}
-function save(){try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+try{const x=localStorage.getItem(SKEY);if(x)st=Object.assign(st,JSON.parse(x)||{})}catch(e){}
+if(st.log.some(e=>e.p>P||e.q>=Q.length)){st={log:[],cnt:{},absent:[],plan:null,cur:null}}
+function save(){try{localStorage.setItem(SKEY,JSON.stringify(st))}catch(e){}}
+function saveCfg(){try{localStorage.setItem(CKEY,JSON.stringify(cfg))}catch(e){}}
 function rnd(n){const a=new Uint32Array(1),lim=Math.floor(4294967296/n)*n;do{crypto.getRandomValues(a)}while(a[0]>=lim);return a[0]%n}
 const $=id=>document.getElementById(id);
 let busy=false;
 function ids(){const r=[];for(let i=1;i<=P;i++)if(!st.absent.includes(i))r.push(i);return r}
-function maxOf(p){return st.plan?st.plan.filter(x=>x===p).length:2}
+function maxOf(p){return st.plan?st.plan.filter(x=>x===p).length:1}
 function locked(){return busy||st.log.length>0||!!st.plan}
 function shuf(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
-function makePlan(a){
-  const N=a.length,T=Q.length,E=T-2*N;
-  if(E<0||E>N)return null;
-  let plan=null;
-  for(let k=0;k<500;k++){
-    plan=[...shuf(a),...shuf(a),...shuf(a).slice(0,E)];
-    let ok=true;for(let t=1;t<plan.length;t++)if(plan[t]===plan[t-1]){ok=false;break}
-    if(ok)break;
-  }
+function makePlan(a,T){
+  const N=a.length,k=Math.floor(T/N),E=T-k*N,plan=[];
+  const add=cnt=>{let r;for(let tr=0;tr<200;tr++){r=shuf(a).slice(0,cnt);if(!(N>1&&plan.length&&r.length&&r[0]===plan[plan.length-1]))break}plan.push(...r)};
+  for(let i=0;i<k;i++)add(N);
+  if(E>0)add(E);
   return plan;
+}
+const pl=(n,w)=>w+(n>1?"s":"");
+function ruleText(N,T){
+  if(N<1)return "Aucun collaborateur.";
+  const k=Math.floor(T/N),E=T-k*N;
+  if(k===0)return T+" "+pl(T,"question")+" pour "+N+" présents : seulement "+T+" "+pl(T,"personne")+" seront tirées (1 question chacune).";
+  if(E===0)return N+" présents : chacun répond à "+k+" "+pl(k,"question")+" (total "+T+").";
+  return N+" présents : "+(N-E)+" "+pl(N-E,"personne")+" × "+k+" "+pl(k,"question")+" et "+E+" "+pl(E,"personne")+" × "+(k+1)+" "+pl(k+1,"question")+" (total "+T+").";
+}
+function subText(N,T){
+  if(N<1)return T+" questions";
+  const k=Math.floor(T/N),E=T-k*N;
+  if(k===0)return T+" questions";
+  if(E===0)return T+" questions · "+N+" × "+k;
+  return T+" questions · "+(N-E)+" × "+k+", "+E+" × "+(k+1);
 }
 function tiles(el,text,cls,anim){
   el.innerHTML="";
@@ -197,7 +232,7 @@ function paintQ(q,anim){
   c.innerHTML="";
   const tk=document.createElement('div');tk.className="tk"+(anim?" in":"");
   const mk=(t,cls,txt)=>{const d=document.createElement(t);if(cls)d.className=cls;if(txt!==undefined)d.textContent=txt;return d};
-  const top=mk('div','tk-top');top.append(mk('span',null,'Billet de tirage'),mk('span',null,'E1400 / E1450'));
+  const top=mk('div','tk-top');top.append(mk('span',null,'Billet de tirage'),mk('span',null,cfg.module));
   const body=mk('div','tk-body'),l=mk('div','tk-l'),r=mk('div','tk-r');
   l.append(mk('small',null,'N°'),mk('b',null,String(e.p)),mk('span',null,NAMES[e.p-1]||""));
   r.append(mk('small',null,'Question n° '+(q+1)),mk('p',null,Q[q]));
@@ -225,15 +260,21 @@ function renderPres(){
     lab.append(cb,b,sp);box.appendChild(lab);
   });
 }
+function paintHead(){
+  $('modn').textContent="Module : "+cfg.module;
+  $('trn').textContent=cfg.trainer||"";
+  $('formw').style.display=cfg.trainer?"":"none";
+  document.title="Tirage au sort – "+cfg.module;
+}
 function render(){
-  const a=ids(),N=a.length,T=Q.length,E=T-2*N,ok=N>=MINP&&E>=0&&E<=N,u=st.log.length;
+  const a=ids(),N=a.length,T=Q.length,u=st.log.length,ok=N>=1&&T>=1;
   renderPres();
-  $('rule').textContent=ok?N+" présents : "+(N-E)+" personne"+((N-E)>1?"s":"")+" × 2 questions et "+E+" personne"+(E>1?"s":"")+" × 3 questions (total "+T+")."
-    :"Il faut au moins "+MINP+" personnes présentes pour répartir les "+T+" questions (3 questions maximum par personne).";
-  $('sub').textContent=ok?T+" questions · "+(N-E)+" × 2 questions, "+E+" × 3 questions":T+" questions";
-  $('s1').textContent="Tirages : "+u+" / "+T;
+  $('rule').textContent=ruleText(N,T);
+  $('sub').textContent=subText(N,T);
+  $('s1').textContent="Tirages : "+u+" / "+(st.plan?st.plan.length:Math.min(T,Math.max(T,0)));
   $('s2').textContent="Présents : "+N+" / "+P;
-  $('bar').style.width=(100*u/T)+"%";$('lk').style.left="max(34px,"+(100*u/T)+"%)";
+  const tot=st.plan?st.plan.length:T;
+  $('bar').style.width=(tot?100*u/tot:0)+"%";$('lk').style.left="max(34px,"+(tot?100*u/tot:0)+"%)";
   const l=$('list');l.innerHTML="";
   NAMES.forEach((nm,k)=>{
     const i=k+1,d=document.createElement('div'),ab=st.absent.includes(i);
@@ -250,8 +291,8 @@ function render(){
     [st.log.length-idx,e.p,NAMES[e.p-1],ord(e.n)+(done?" (terminé)":""),"Q"+(e.q+1)+" – "+Q[e.q]].forEach((v,j)=>{const td=document.createElement('td');td.textContent=v;if(j===3&&done)td.className="tag";tr.appendChild(td)});
     rows.appendChild(tr);
   });
-  $('bNum').disabled=busy||u>=T||!ok;
-  if(u>=T)$('lbl').textContent="Tirage terminé : les "+T+" questions sont attribuées.";
+  $('bNum').disabled=busy||!ok||(st.plan&&u>=st.plan.length)||u>=T;
+  if(u>0&&st.plan&&u>=st.plan.length)$('lbl').textContent="Tirage terminé : les "+st.plan.length+" questions sont attribuées.";
 }
 const SPK='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5L6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 010 7M19 5a10 10 0 010 14"/></svg>';
 const SYN=window.speechSynthesis||null;
@@ -266,18 +307,19 @@ function chime(){return new Promise(res=>{
   setTimeout(res,2100)})}
 function frVoice(){const v=SYN?SYN.getVoices():[],f=x=>(x.lang||"").toLowerCase().replace("_","-");return v.find(x=>f(x).startsWith("fr-fr"))||v.find(x=>f(x).startsWith("fr"))||null}
 function nice(n){return n.toLowerCase().replace(/(^|\s)\S/g,c=>c.toUpperCase())}
-function spoken(p){return PRON[p]||nice(NAMES[p-1])}
+function spoken(p){return SPOK[p-1]||nice(NAMES[p-1])}
 function say(text,force){return new Promise(res=>{
   if(!SYN||(!sound&&!force)){res();return}
   const u=new SpeechSynthesisUtterance(text),v=frVoice();u.lang="fr-FR";if(v)u.voice=v;u.rate=.9;
   let done=false;const f=()=>{if(!done){done=true;res()}};
   u.onend=f;u.onerror=f;setTimeout(f,9000);
   SYN.cancel();SYN.speak(u)})}
+const ORD=["","","Deuxième","Troisième","Quatrième","Cinquième","Sixième"];
 async function announce(p,n){
   if(!SYN||!sound)return;
   $('lbl').textContent="Annonce en cours…";
   await chime();
-  await say("Attention. Numéro "+p+". "+spoken(p)+"."+(n===2?" Deuxième passage.":n===3?" Troisième passage.":""));
+  await say("Attention. Numéro "+p+". "+spoken(p)+"."+(n>1?" "+(ORD[n]?ORD[n]+" passage.":"Passage numéro "+n+"."):""));
 }
 async function revealQ(q,anim){
   const c=$('qcard');c.className="qcard show";
@@ -287,8 +329,9 @@ async function revealQ(q,anim){
 }
 $('bNum').onclick=async()=>{
   const a=ids(),T=Q.length;
-  if(busy||st.log.length>=T||a.length<MINP)return;
-  if(!st.plan){const pl=makePlan(a);if(!pl)return;st.plan=pl;save()}
+  if(busy||a.length<1||T<1)return;
+  if(!st.plan){st.plan=makePlan(a,T);save()}
+  if(st.log.length>=st.plan.length)return;
   unlock();busy=true;render();
   const p=st.plan[st.log.length],q=st.log.length,led=$('led');
   badge("");$('qcard').className="qcard";$('lbl').textContent="Tirage en cours…";led.className="led spin";
@@ -305,20 +348,51 @@ $('bNum').onclick=async()=>{
   await revealQ(q,true);
   busy=false;render();
 };
-$('reset').onclick=()=>{
-  if(busy)return;const rb=$('reset');
-  if(!rb.dataset.arm){rb.dataset.arm="1";rb.textContent="Cliquer encore pour confirmer";setTimeout(()=>{delete rb.dataset.arm;rb.textContent="Réinitialiser"},4000);return}
-  delete rb.dataset.arm;rb.textContent="Réinitialiser";
+function armed(btn,txt){
+  if(!btn.dataset.arm){btn.dataset.o=btn.textContent;btn.dataset.arm="1";btn.textContent=txt;setTimeout(()=>{if(btn.dataset.arm){delete btn.dataset.arm;btn.textContent=btn.dataset.o}},4000);return false}
+  delete btn.dataset.arm;btn.textContent=btn.dataset.o;return true;
+}
+function resetDraw(keepAbsent){
   try{if(SYN)SYN.cancel()}catch(e){}
-  st={log:[],cnt:{},absent:st.absent,plan:null,cur:null};save();
-  board("-","EN ATTENTE",false);$('led').className="led";badge("");$('qcard').className="qcard";$('lbl').textContent="Prêt ? Lance le tirage.";render();
+  st={log:[],cnt:{},absent:keepAbsent?st.absent:[],plan:null,cur:null};save();
+  board("-","EN ATTENTE",false);$('led').className="led";badge("");$('qcard').className="qcard";$('lbl').textContent="Prêt ? Lance le tirage.";
+}
+$('reset').onclick=()=>{
+  if(busy)return;
+  if(!armed($('reset'),"Cliquer encore pour confirmer"))return;
+  resetDraw(true);render();
 };
+function lines(t){return t.split(/\r?\n/).map(x=>x.trim()).filter(Boolean)}
+function fillCfg(){$('cModule').value=cfg.module;$('cTrainer').value=cfg.trainer||"";$('cNames').value=cfg.names.join("\n");$('cQs').value=cfg.qs.join("\n");cfgInfo()}
+function cfgInfo(){
+  const n=lines($('cNames').value).length,t=lines($('cQs').value).length;
+  $('cInfo').textContent=n+" "+pl(n,"collaborateur")+" · "+t+" "+pl(t,"question")+" → "+ruleText(n,t).replace(/^\d+ présents : /,"").replace(/^Aucun collaborateur\.$/,"Ajoute au moins un collaborateur.");
+}
+["cNames","cQs"].forEach(id=>$(id).addEventListener("input",cfgInfo));
+function applyCfg(c){
+  cfg=c;saveCfg();derive();resetDraw(false);paintHead();fillCfg();render();
+  $('cMsg').textContent="Configuration appliquée. Le tirage a été réinitialisé.";
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+$('cApply').onclick=()=>{
+  if(busy)return;
+  const c={module:$('cModule').value.trim()||"Module",trainer:$('cTrainer').value.trim(),names:lines($('cNames').value),qs:lines($('cQs').value)};
+  if(!c.names.length||!c.qs.length){$('cMsg').textContent="Ajoute au moins 1 collaborateur et 1 question.";return}
+  if(st.log.length>0&&!armed($('cApply'),"Cliquer encore : le tirage en cours sera effacé"))return;
+  applyCfg(c);
+};
+$('cDef').onclick=()=>{
+  if(busy)return;
+  if(!armed($('cDef'),"Cliquer encore pour restaurer"))return;
+  applyCfg(JSON.parse(JSON.stringify(DEF)));
+};
+$('goPres').onclick=e=>{e.preventDefault();$('presence').scrollIntoView({behavior:"smooth",block:"center"})};
+$('goCfg').onclick=e=>{e.preventDefault();$('config').scrollIntoView({behavior:"smooth",block:"start"})};
 const snd=$('snd');
 if(!SYN){snd.style.display="none";document.body.classList.add("nosyn")}
 function paintSnd(){snd.textContent=sound?"Son : activé":"Son : coupé"}
 snd.onclick=()=>{sound=!sound;try{localStorage.setItem("tirage_son",sound?"on":"off")}catch(e){}if(!sound&&SYN)SYN.cancel();else unlock();paintSnd()};
-$('goPres').onclick=e=>{e.preventDefault();$('presence').scrollIntoView({behavior:"smooth",block:"center"})};
-paintSnd();
+paintSnd();paintHead();fillCfg();
 if(st.cur){board(st.cur,NAMES[st.cur-1],false);$('led').className="led ok";const le=st.log[st.log.length-1];if(le)revealQ(le.q,false)}else board("-","EN ATTENTE",false);
 render();
 </script></body></html>
